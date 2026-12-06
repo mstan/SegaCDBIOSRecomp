@@ -1,0 +1,36 @@
+{
+  "format": 1,
+  "project": "SegaCDBIOS",
+  "version": "0.1.0",
+  "ui": "external/recomp-ui",
+  "machine_providers": [
+    "external/segacdrecomp/cmake/SegaCDTitle.cmake"
+  ],
+  "programs": [
+    {
+      "target": "SegaCDBIOS",
+      "name": "Sega CD BIOS",
+      "prefix": "segacd_bios",
+      "game": "game",
+      "rom": "segacd_bios.bin",
+      "cover": "boxart.png",
+      "machine": "segacd",
+      "bios_only": true,
+      "sources": [
+        "game/segacd_bios_spec.c"
+      ],
+      "includes": [
+        "game"
+      ],
+      "bios": [
+        {
+          "sha256": "807384678ef259494d943eddb6954dfc7069693d0dde0c424e2028488d88e81a",
+          "size": 131072,
+          "name": "US Model 1 v1.10",
+          "region": "US",
+          "model": "Model 1"
+        }
+      ]
+    }
+  ]
+}
