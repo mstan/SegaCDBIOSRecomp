@@ -14,5 +14,5 @@ static const SegaCDNativeProgram *program(void)
 }
 const SegaCDAppTitle segacd_app_title={
     "Sega CD BIOS","v0.1.0","segacd_bios.brm","segacd_bios-settings.ini","boxart.png",320,0,
-    program,bind_inputs,accept_bios,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL
+    program,bind_inputs,accept_bios,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL
 };
