@@ -22,6 +22,12 @@
       "includes": [
         "game"
       ],
+      "resources": [
+        {
+          "source": "external/segacdrecomp/runner/cd/ARES-LICENSE.txt",
+          "destination": "licenses/ares.txt"
+        }
+      ],
       "bios": [
         {
           "sha256": "807384678ef259494d943eddb6954dfc7069693d0dde0c424e2028488d88e81a",
