@@ -18,6 +18,6 @@ python external/segacdrecomp/external/segagenesisrecomp/tools/build_title.py \
   --profile quick --jobs 4
 ```
 
-The common provider generates the BIOS catalog in the build tree. Native-first
-execution and counted fallback use the same defaults as disc titles. This source
+The common provider generates the BIOS native module in the build tree. Native
+execution with counted fallback uses the same defaults as disc titles. This source
 stand-up does not establish owner acceptance or a published release.
